@@ -8,14 +8,35 @@ body {
     background: var(--bg);
     color: var(--fontColor);
     font-family: helvetica;
+    margin: 0;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+#msg {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+ul {
+    padding-left: 20px;
+    margin: 20px 0;
 }
 
 li {
     list-style: circle;
+    margin: 8px 0;
+    font-size: 1rem;
 }
 
 .list {
     list-style: square;
+    font-weight: bold;
 }
 
 .light-theme {
@@ -42,4 +63,18 @@ li {
     border: none;
     color: var(--btnFontColor);
     background-color: var(--btnBg);
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 3px 3px 12px rgba(0,0,0,0.4);
+}
+
+.btn:active {
+    transform: scale(0.95);
 }
